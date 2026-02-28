@@ -1,0 +1,7 @@
+:root{
+  --pmi-mm-bg: var(--pmi-color-surface, #ffffff);
+  --pmi-mm-text: var(--pmi-color-text, #111111);
+}
+
+.header-nav .pmi-mm-toggle{color:inherit;}
+.mobile-menu .pmi-mm-toggle{color:inherit;}

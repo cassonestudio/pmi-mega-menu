@@ -1,0 +1,46 @@
+{
+    "name": "cassonestudio/pmi-mega-menu",
+    "description": "Transform your WordPress menu into a premium Mega Menu with Gutenberg blocks",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Cassone Studio",
+            "email": "contato@cassonestudio.com.br",
+            "homepage": "https://cassonestudio.com.br"
+        }
+    ],
+    "keywords": [
+        "wordpress",
+        "mega-menu",
+        "gutenberg",
+        "navigation",
+        "mobile-first"
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "PMI_Mega_Menu\\": "src/"
+        },
+        "files": [
+            "src/Config.php"
+        ]
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0",
+        "wp-coding-standards/wpcs": "^3.0",
+        "phpcompatibility/php-compatibility": "^9.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "phpcs": "phpcs --standard=WordPress src/",
+        "phpcbf": "phpcbf --standard=WordPress src/",
+        "phpunit": "phpunit"
+    }
+}

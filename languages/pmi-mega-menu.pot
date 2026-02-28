@@ -1,0 +1,216 @@
+# Copyright (C) 2024 Cassone Studio
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PMI Mega Menu 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pmi-mega-menu\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Version: 2.0\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Language: en_US\n"
+"X-Generator: WP-CLI\n"
+"X-Domain: pmi-mega-menu\n"
+
+#. Plugin Name of the plugin
+msgid "PMI Mega Menu"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://cassonestudio.com.br/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Mega Menu mobile-first com painéis Gutenberg por item de menu."
+msgstr ""
+
+#. Author of the plugin
+msgid "Cassone Studio"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://cassonestudio.com.br/"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Mega Menu Panels"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Mega Menu Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Add New"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Add New Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Edit Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "New Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "View Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Search Panels"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "No panels found."
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "No panels found in Trash."
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgid "Mega Menu"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "None"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Enable Mega Menu"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Mega Menu Panel"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Select a panel"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "draft"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Edit panel"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Create new"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Create panel"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Width"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Custom width (e.g. 980px)"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Columns (desktop)"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Columns (tablet)"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Align"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Desktop trigger"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Icon"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Icon position"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Badge text"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Badge color"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Badge position"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Featured image"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Remove"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Upload image"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Subtitle"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "e.g. View all products"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "Opening animation"
+msgstr ""
+
+#: inc/class-pmi-mm-menu-fields.php
+msgid "e.g. New!"
+msgstr ""
+
+#: inc/class-pmi-mm-integration.php
+msgid "Open submenu: %s"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgctxt "post type"
+msgid "Panels"
+msgstr ""
+
+#: inc/class-pmi-mm-panel-cpt.php
+msgctxt "post type"
+msgid "Panel"
+msgstr ""
+
+#. translators: %s: Plugin name
+#: pmi-mega-menu.php
+msgid "Plugin %s activated."
+msgstr ""
+
+#. translators: %s: Plugin name
+#: pmi-mega-menu.php
+msgid "Plugin %s deactivated."
+msgstr ""
+
+#: pmi-mega-menu.php
+msgid "PMI Mega Menu requires WordPress 6.0 or higher."
+msgstr ""
+
+#: pmi-mega-menu.php
+msgid "PMI Mega Menu requires PHP 7.4 or higher."
+msgstr ""

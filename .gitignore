@@ -1,0 +1,32 @@
+# Dependencies
+/vendor/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# WordPress
+wp-content/
+wp-config.php
+.htaccess
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.bak
+
+# Internal Documentation (for agents only)
+/docs/

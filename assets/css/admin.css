@@ -1,0 +1,384 @@
+/* PMI Mega Menu - Premium Admin Styles */
+
+.pmi-mm-fields {
+  margin: 16px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: pmiSlideDown 0.4s ease-out;
+}
+
+@keyframes pmiSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pmi-mm-fields:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-color: #c9c9c9;
+}
+
+.pmi-mm-fields .pmi-mm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.pmi-mm-fields .pmi-mm-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pmi-mm-fields .pmi-mm-logo-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+}
+
+.pmi-mm-fields .pmi-mm-logo-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: #2d3748;
+  letter-spacing: -0.3px;
+}
+
+.pmi-mm-fields .pmi-mm-badge-version {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.pmi-mm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.pmi-mm-fields .description {
+  margin-bottom: 0;
+}
+
+.pmi-mm-fields .field-pmi-mm-panel {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px dashed #e9ecef;
+}
+
+.pmi-mm-fields .field-pmi-mm-enabled {
+  background: rgba(102, 126, 234, 0.08);
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  transition: all 0.3s ease;
+}
+
+.pmi-mm-fields .field-pmi-mm-enabled:hover {
+  background: rgba(102, 126, 234, 0.12);
+}
+
+.pmi-mm-fields .field-pmi-mm-enabled label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.pmi-mm-fields .field-pmi-mm-enabled input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #667eea;
+  cursor: pointer;
+}
+
+.pmi-mm-panel-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.pmi-mm-panel-actions .button {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pmi-mm-panel-actions .button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pmi-mm-panel-actions .button.button-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.pmi-mm-panel-actions .button.button-secondary {
+  background: #f1f3f4;
+  color: #4a5568;
+}
+
+.pmi-mm-icon-grid,
+.pmi-mm-badge-grid {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #e9ecef;
+}
+
+.pmi-mm-icon-grid::before,
+.pmi-mm-badge-grid::before {
+  content: attr(data-section);
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #a0aec0;
+  margin-bottom: 12px;
+}
+
+.pmi-mm-icon-grid {
+  background: linear-gradient(135deg, #f0fff4 0%, #f8fff8 100%);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(72, 187, 120, 0.2);
+}
+
+.pmi-mm-badge-grid {
+  background: linear-gradient(135deg, #fff5f5 0%, #fff8f8 100%);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(245, 101, 101, 0.2);
+}
+
+.pmi-mm-image-preview {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 2px dashed #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.pmi-mm-image-preview:hover {
+  border-color: #cbd5e0;
+}
+
+.pmi-mm-image-preview img {
+  max-width: 120px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.pmi-mm-image-preview img:hover {
+  transform: scale(1.05);
+}
+
+.pmi-mm-image-preview .button {
+  margin-top: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.pmi-mm-color-picker {
+  width: 100%;
+  height: 40px;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pmi-mm-color-picker:hover {
+  border-color: #cbd5e0;
+  transform: scale(1.02);
+}
+
+/* Section Titles */
+.pmi-mm-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #718096;
+  margin-bottom: 12px;
+}
+
+.pmi-mm-section-title::before {
+  content: "";
+  width: 4px;
+  height: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px;
+}
+
+/* Enhanced Selects */
+.pmi-mm-fields select {
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #2d3748;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pmi-mm-fields select:hover {
+  border-color: #cbd5e0;
+}
+
+.pmi-mm-fields select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Enhanced Inputs */
+.pmi-mm-fields input[type="text"],
+.pmi-mm-fields input[type="number"] {
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #2d3748;
+  transition: all 0.2s ease;
+}
+
+.pmi-mm-fields input[type="text"]:focus,
+.pmi-mm-fields input[type="number"]:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Animations */
+@keyframes pmiFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pmiPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.pmi-mm-fields .pmi-mm-active-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  animation: pmiPulse 2s infinite;
+}
+
+/* Tooltip */
+.pmi-mm-tooltip {
+  position: relative;
+}
+
+.pmi-mm-tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 12px;
+ d3748;
+ background: #2  color: white;
+  font-size: 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  z-index: 1000;
+}
+
+.pmi-mm-tooltip:hover::after {
+  opacity: 1;
+  visibility: visible;
+  bottom: calc(100% + 8px);
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .pmi-mm-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 782px) {
+  .pmi-mm-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .pmi-mm-fields .pmi-mm-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .pmi-mm-fields {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+    border-color: #4a5568;
+  }
+  
+  .pmi-mm-fields:hover {
+    border-color: #718096;
+  }
+  
+  .pmi-mm-fields .pmi-mm-logo-text,
+  .pmi-mm-fields .field-pmi-mm-enabled label {
+    color: #e2e8f0;
+  }
+  
+  .pmi-mm-fields select,
+  .pmi-mm-fields input[type="text"],
+  .pmi-mm-fields input[type="number"] {
+    background: #1a202c;
+    border-color: #4a5568;
+    color: #e2e8f0;
+  }
+}

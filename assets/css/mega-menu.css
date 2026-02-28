@@ -1,0 +1,274 @@
+:root{
+  --pmi-mm-bg: #ffffff;
+  --pmi-mm-text: #111111;
+  --pmi-mm-border: rgba(0,0,0,.12);
+  --pmi-mm-shadow: 0 10px 30px rgba(0,0,0,.12);
+  --pmi-mm-radius: 12px;
+  --pmi-mm-z: 9999;
+  --pmi-mm-gap: 16px;
+  --pmi-mm-badge-color: #e53935;
+  --pmi-mm-transition: 0.3s ease;
+  --pmi-mm-icon-size: 18px;
+  --pmi-mm-icon-gap: 8px;
+}
+
+.pmi-mm-item{position:relative;display:inline-flex;align-items:center;}
+
+.pmi-mm-toggle{
+  display:inline-flex;
+  width:44px;
+  height:44px;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  align-items:center;
+  justify-content:center;
+}
+
+.pmi-mm-toggle::before{
+  content:"";
+  width:10px;
+  height:10px;
+  border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor;
+  transform:rotate(45deg);
+  opacity:.8;
+  transition:transform var(--pmi-mm-transition),opacity var(--pmi-mm-transition);
+}
+
+.pmi-mm-item.pmi-mm-active .pmi-mm-toggle::before{
+  transform:rotate(-135deg);
+  opacity:1;
+}
+
+.pmi-mm-submenu[hidden]{display:none !important;}
+
+.pmi-mm-submenu{
+  position:static;
+  width:100%;
+  background:var(--pmi-mm-bg);
+  color:var(--pmi-mm-text);
+  border:1px solid var(--pmi-mm-border);
+  border-radius:var(--pmi-mm-radius);
+  box-shadow:var(--pmi-mm-shadow);
+  margin-top:8px;
+  z-index:var(--pmi-mm-z);
+  opacity:1;
+  transform:translateY(0);
+  transition:opacity var(--pmi-mm-transition),transform var(--pmi-mm-transition);
+}
+
+.pmi-mm-inner{padding:16px;}
+
+.pmi-mm-panel-content{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:var(--pmi-mm-gap);
+}
+
+.pmi-mm-icon{
+  font-size:var(--pmi-mm-icon-size);
+  line-height:1;
+  speak:never;
+  font-style:normal;
+  font-weight:400;
+  font-variant:normal;
+  text-transform:none;
+  -webkit-font-smoothing:antialiased;
+}
+
+.pmi-mm-item.pmi-mm-icon-left .pmi-mm-icon{
+  margin-right:var(--pmi-mm-icon-gap);
+}
+
+.pmi-mm-item.pmi-mm-icon-right .pmi-mm-icon{
+  margin-left:var(--pmi-mm-icon-gap);
+  order:10;
+}
+
+.pmi-mm-item.pmi-mm-icon-top{
+  flex-direction:column;
+}
+
+.pmi-mm-item.pmi-mm-icon-top .pmi-mm-icon{
+  margin-bottom:var(--pmi-mm-icon-gap);
+}
+
+.pmi-mm-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:2px 8px;
+  font-size:11px;
+  font-weight:600;
+  line-height:1.4;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  color:#fff;
+  background:var(--pmi-mm-badge-color);
+  border-radius:4px;
+  white-space:nowrap;
+}
+
+.pmi-mm-item.pmi-mm-badge-left .pmi-mm-badge{
+  margin-right:var(--pmi-mm-icon-gap);
+}
+
+.pmi-mm-item.pmi-mm-badge-right .pmi-mm-badge{
+  margin-left:var(--pmi-mm-icon-gap);
+  order:10;
+}
+
+.pmi-mm-item.pmi-mm-badge-top-left{
+  position:relative;
+}
+
+.pmi-mm-item.pmi-mm-badge-top-left .pmi-mm-badge{
+  position:absolute;
+  top:0;
+  left:0;
+  transform:translate(-30%,-30%);
+  padding:2px 6px;
+  font-size:10px;
+}
+
+.pmi-mm-item.pmi-mm-badge-top-right{
+  position:relative;
+}
+
+.pmi-mm-item.pmi-mm-badge-top-right .pmi-mm-badge{
+  position:absolute;
+  top:0;
+  right:0;
+  transform:translate(30%,-30%);
+  padding:2px 6px;
+  font-size:10px;
+}
+
+.pmi-mm-image{
+  display:block;
+  max-width:100%;
+  height:auto;
+  border-radius:8px;
+  margin-bottom:var(--pmi-mm-icon-gap);
+}
+
+.pmi-mm-item.pmi-mm-icon-left .pmi-mm-image{
+  margin-right:var(--pmi-mm-icon-gap);
+  margin-bottom:0;
+}
+
+.pmi-mm-item.pmi-mm-icon-right .pmi-mm-image{
+  margin-left:var(--pmi-mm-icon-gap);
+  margin-bottom:0;
+  order:10;
+}
+
+.pmi-mm-subtitle{
+  display:block;
+  font-size:12px;
+  color:rgba(0,0,0,0.6);
+  line-height:1.4;
+  margin-top:2px;
+}
+
+@media (min-width: 768px){
+  .pmi-mm-panel-content{grid-template-columns:repeat(2, minmax(0, 1fr));}
+}
+
+@media (min-width: 1024px){
+  .pmi-mm-submenu{
+    position:absolute;
+    top:100%;
+    left:0;
+    min-width:320px;
+    width:var(--pmi-mm-custom-width, auto);
+  }
+
+  .pmi-mm-width-container .pmi-mm-submenu{min-width:640px;}
+  .pmi-mm-width-full .pmi-mm-submenu{left:0;right:0;width:auto;}
+
+  .pmi-mm-align-center .pmi-mm-submenu{left:50%;transform:translateX(-50%);}
+  .pmi-mm-align-right .pmi-mm-submenu{left:auto;right:0;}
+
+  .pmi-mm-item.pmi-mm-animation-fade .pmi-mm-submenu{
+    opacity:0;
+    visibility:hidden;
+  }
+  .pmi-mm-item.pmi-mm-animation-fade.pmi-mm-active .pmi-mm-submenu{
+    opacity:1;
+    visibility:visible;
+  }
+
+  .pmi-mm-item.pmi-mm-animation-fade-up .pmi-mm-submenu{
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+  }
+  .pmi-mm-item.pmi-mm-animation-fade-up.pmi-mm-active .pmi-mm-submenu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+  }
+
+  .pmi-mm-item.pmi-mm-animation-fade-down .pmi-mm-submenu{
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(-10px);
+  }
+  .pmi-mm-item.pmi-mm-animation-fade-down.pmi-mm-active .pmi-mm-submenu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+  }
+
+  .pmi-mm-item.pmi-mm-animation-slide-up .pmi-mm-submenu{
+    opacity:1;
+    transform:translateY(10px);
+    visibility:visible;
+  }
+  .pmi-mm-item.pmi-mm-animation-slide-up.pmi-mm-active .pmi-mm-submenu{
+    transform:translateY(0);
+  }
+
+  .pmi-mm-item.pmi-mm-animation-slide-down .pmi-mm-submenu{
+    opacity:1;
+    transform:translateY(-10px);
+    visibility:visible;
+  }
+  .pmi-mm-item.pmi-mm-animation-slide-down.pmi-mm-active .pmi-mm-submenu{
+    transform:translateY(0);
+  }
+
+  .pmi-mm-item.pmi-mm-animation-scale .pmi-mm-submenu{
+    opacity:0;
+    visibility:hidden;
+    transform:scale(0.95);
+  }
+  .pmi-mm-item.pmi-mm-animation-scale.pmi-mm-active .pmi-mm-submenu{
+    opacity:1;
+    visibility:visible;
+    transform:scale(1);
+  }
+
+  .pmi-mm-trigger-hover:hover > .pmi-mm-submenu,
+  .pmi-mm-trigger-hover.pmi-mm-active > .pmi-mm-submenu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+  }
+
+  .pmi-mm-trigger-hover.pmi-mm-animation-fade .pmi-mm-submenu,
+  .pmi-mm-trigger-hover.pmi-mm-animation-fade-up .pmi-mm-submenu,
+  .pmi-mm-trigger-hover.pmi-mm-animation-fade-down .pmi-mm-submenu,
+  .pmi-mm-trigger-hover.pmi-mm-animation-scale .pmi-mm-submenu{
+    display:block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .pmi-mm-toggle::before,
+  .pmi-mm-submenu{
+    transition:none;
+  }
+}
